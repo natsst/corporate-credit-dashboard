@@ -197,5 +197,7 @@ Thresholds are calibrated against S&P Global and Moody's published sector guidan
 
 ## Author
 
+**Nathan SUSSET**
+
 Built as a standalone demonstration of applied credit analysis tooling in Python.
 Designed to reflect the analytical frameworks used in Corporate & Institutional Banking credit teams.
